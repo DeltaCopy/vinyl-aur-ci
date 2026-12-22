@@ -2,7 +2,7 @@ package:
     name: vinyl
     type: aur
     url: https://aur.archlinux.org/packages/vinyl
-    source: https://github.com/ekaaty/vinyl-theme/archive/refs/tags/$version.tar.gz
+    source: https://github.com/ekaaty/vinyl-theme/archive/refs/tags/v$version.tar.gz
     version: $version
     update-required: $update-required
     last-checked: $last-checked
