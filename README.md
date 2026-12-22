@@ -4,9 +4,7 @@
 
   Upstream repository:  https://github.com/ekaaty/vinyl-theme
 
-  AUR packages:
-
-  - https://aur.archlinux.org/packages/vinyl
+  AUR package: https://aur.archlinux.org/packages/vinyl
 
   [![Vinyl AUR CI](https://github.com/DeltaCopy/vinyl-aur-ci/actions/workflows/vinyl-aur-ci.yml/badge.svg)](https://github.com/DeltaCopy/vinyl-aur-ci/actions/workflows/vinyl-aur-ci.yml)
 
